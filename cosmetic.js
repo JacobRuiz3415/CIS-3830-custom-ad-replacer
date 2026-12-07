@@ -6,8 +6,8 @@
   const DEFAULT_SETTINGS = {
     mode: "text",
     replacementText: "Ad blocked · Replaced with custom content",
-    replacementImageUrl: "",
-    replacementLinkUrl: ""
+    replacementImageUrl: "https://www.google.com/imgres?q=github%20png&imgurl=https%3A%2F%2Fbrand.github.com%2F_next%2Fstatic%2Fmedia%2Flogo-03.cc5e5332.png&imgrefurl=https%3A%2F%2Fbrand.github.com%2Ffoundations%2Flogo&docid=jedVOBCxSd2AsM&tbnid=4C6juNrAOnyiKM&vet=12ahUKEwjZwIuTrcKYAxU9C4AAHfLMLHMQnPAOegQIPRAA..i&w=1600&h=594&hcb=2&ved=2ahUKEwjZwIuTrcKYAxU9C4AAHfLMLHMQnPAOegQIPRAAmyGithub.png",
+    replacementLinkUrl: "https://github.com/JacobRuiz3415/cis3830-final-twin/blob/main/package-lock.json"
   };
 
   const AD_SELECTORS = [
