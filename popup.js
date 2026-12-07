@@ -4,8 +4,8 @@
   const DEFAULT_SETTINGS = {
     mode: "text",
     replacementText: "Ad blocked · Replaced with custom content",
-    replacementImageUrl: "",
-    replacementLinkUrl: ""
+    replacementImageUrl: "myReplacement.png",
+    replacementLinkUrl: "https://github.com/JacobRuiz3415"
   };
 
   const form = document.getElementById("settingsForm");
