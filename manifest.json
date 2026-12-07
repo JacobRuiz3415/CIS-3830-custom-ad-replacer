@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Custom Ad Blocker & Replacer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Blocks known ad/tracking network requests and replaces ad slots with user-configured text or images.",
   "permissions": [
     "declarativeNetRequest",
